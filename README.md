@@ -11,4 +11,6 @@ Fan-made, with play money only. Not linked to the BCCI, the IPL, or any team or 
 - Stats: ball-by-ball data from [Cricsheet](https://cricsheet.org) (ODC-BY 1.0), IPL 2008 to 2026
 - Squads: IPL 2027 squads as published after the 16 December 2026 auction
 - 3D people: MakeHuman (CC0), built with ara3d (MIT). Some motion from mocap.cs.cmu.edu, created with funding from NSF EIA-0196217
+- Flags: flag-icons (MIT)
+- Shirt numbers: Wikipedia team pages. Shirts and cards are our own drawings in the teams' colours
 - Rendering: three.js (MIT). Fonts: League Gothic and Barlow (OFL)
